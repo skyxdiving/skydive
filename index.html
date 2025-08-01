@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to right, #aee2ff, #b9fbc0, #d0f4ff); /* Sky blue gradient */
+      margin: 0;
+      padding: 0;
+      font-family: 'Pacifico', cursive;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .birthday-text {
+      font-size: 5rem;
+      color: #003366; /* Deep royal blue */
+      margin-top: 40px;
+      text-align: center;
+      text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.3); /* Soft glow */
+    }
+
+    .photo-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 80%;
+      margin-top: 60px;
+      gap: 40px;
+    }
+
+    .photo {
+      width: 220px;
+      height: 340px;
+      background-color: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .message-box {
+      max-width: 700px;
+      background-color: #ffffffcc;
+      padding: 30px;
+      border-radius: 25px;
+      margin-top: 60px;
+      margin-bottom: 40px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      font-family: 'Georgia', serif;
+    }
+
+    .message-box h1 {
+      color: #003366; /* Same as top text */
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-family: 'Pacifico', cursive;
+    }
+
+    .message-box p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 10px;
+      color: #003366; /* Matching paragraph color */
+    }
+
+    .heart {
+      font-size: 30px;
+      color: #ff69b4;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="birthday-text">Happy Birthday Meri Emaan</div>
+
+  <div class="photo-row">
+    <div class="photo">
+      <img src="eman1.jpg" alt="Eman 1">
+    </div>
+    <div class="photo">
+      <img src="eman2.jpg" alt="Eman 2">
+    </div>
+    <div class="photo">
+      <img src="eman3.jpg" alt="Eman 3">
+    </div>
+  </div>
+
+  <div class="message-box">
+    <h1>Happy Birthday, Emaan! <span class="heart">❤️</span></h1>
+    <p>I don’t think I’ll ever have the perfect words to describe just how much you mean to me — but please know this: you’re the most special part of my life.</p>
+    <p>Your smile, your laugh, your presence… every little thing about you makes my world feel brighter and better.</p>
+    <p>I feel so incredibly lucky to call you mine.</p>
+    <p>On your birthday, my only wish is that you feel the kind of love you give to others — multiplied a thousand times over.</p>
+    <p>I love you more than words could ever fully express.</p>
+    <p><strong>I hope today is just as beautiful, unforgettable, and magical as you are. 💫</strong></p>
+  </div>
+</body>
+</html>
